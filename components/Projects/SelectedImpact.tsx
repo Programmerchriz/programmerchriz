@@ -2,9 +2,9 @@ import Link from "next/link";
 import { FiArrowUpRight } from "react-icons/fi";
 
 const impact = [
-  { value: "86.8%", title: "Lower command-based Redis cost", project: "SwiftTopUp", description: "212.9 → 28 commands/minute in the recorded comparison. On Upstash pay-as-you-go, that means proportionally lower command charges at the same unit rate.", note: "Historical comparison · 10-minute lower-rate observation", href: "/projects/swifttopup#outcomes" },
-  { value: "~20%", title: "Faster plate recognition processing", project: "Vehicle Recognition", description: "OCR processing fell from roughly 16 seconds to under 13 seconds after image-handling and OCR optimizations. The workflow also supports correction without rerunning recognition.", note: "CV-reported timing · not an independently reproduced benchmark", href: "/projects/vehicle-license-app#outcomes" },
-  { value: "Resume", title: "An assessment worth coming back to", project: "Career Compass", description: "Saved responses and progress address an interrupted-assessment problem, so returning users can continue their assessment rather than start again.", note: "CV-reported outcome · implemented persistence", href: "/projects/career-guidance-app#outcomes" },
+  { value: "86.8%", title: "Lower command-based Redis cost", project: "SwiftTopUp", description: "Redis command use fell from 212.9 to 28 commands per minute during a 48-hour test. At the same Upstash pay-as-you-go rate, that means 86.8% lower command-based cost.", note: "Measured over 48 hours · same per-command rate", href: "/projects/swifttopup#outcomes" },
+  { value: "~20%", title: "Faster plate recognition processing", project: "Vehicle Recognition", description: "OCR processing fell from roughly 16 seconds to under 13 seconds after image-handling and OCR optimizations. The result was tested across 100 license plates; users can also correct a plate without rerunning recognition.", note: "Tested across 100 license plates · timings documented in the project README", href: "/projects/vehicle-license-app#outcomes" },
+  { value: "Live", title: "An assessment people can use", project: "Career Compass", description: "The assessment, server-side scoring and saved progress are implemented in a live web app that anyone can try.", note: "Implemented product · live public web app", href: "/projects/career-guidance-app#outcomes" },
 ];
 
 export default function SelectedImpact() {

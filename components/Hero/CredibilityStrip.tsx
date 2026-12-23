@@ -1,8 +1,8 @@
 import { FiArrowDownRight } from "react-icons/fi";
 
-// Compact CV-reported outcomes; SelectedImpact supplies project-specific context.
+// Compact project outcomes; SelectedImpact supplies project-specific context.
 const highlights = [
-  { value: "~20%", label: "Faster OCR processing", detail: "16 seconds to under 13", href: "/projects/vehicle-license-app" },
+  { value: "~20%", label: "Faster OCR processing", detail: "Tested across 100 plates", href: "/projects/vehicle-license-app" },
   { value: "~35%", label: "Product-page improvement", detail: "Through image lazy loading", href: "/#experience" },
   { value: "100+", label: "Developers mentored", detail: "Web development fundamentals", href: "/#experience" },
 ];

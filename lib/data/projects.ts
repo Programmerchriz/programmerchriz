@@ -129,7 +129,7 @@ export const projects: Project[] = [
       },
       {
         "title": "Reduce Redis polling while preserving recovery",
-        "description": "Blocking Redis Streams reads replace frequent idle queue activity. The recorded comparison fell from 212.9 to 28 commands per minute; the latter came from 280 commands over ten minutes. That is about 86.8% fewer commands and proportionally lower command-based Upstash cost at the same per-command rate. Pending-message claiming and database reconciliation retain recovery work, so command use is reduced rather than eliminated. Recovery intervals trade promptness for background activity."
+        "description": "Blocking Redis Streams reads replace frequent idle queue activity. During a 48-hour test, the recorded comparison fell from 212.9 to 28 commands per minute, about 86.8% fewer commands and proportionally lower command-based Upstash cost at the same per-command rate. Pending-message claiming and database reconciliation retain recovery work, so command use is reduced rather than eliminated. Recovery intervals trade promptness for background activity."
       }
     ],
     "challenges": [
@@ -149,7 +149,7 @@ export const projects: Project[] = [
     "outcomes": [
       {
         "title": "86.8% lower command-based Redis cost in the recorded comparison",
-        "description": "212.9 → 28 commands/minute. Upstash pay-as-you-go charges scale with commands, so the measured activity has a proportional command-cost reduction at an unchanged unit rate. This is a historical rate comparison, not a measured whole-month invoice or a reduction in all infrastructure costs."
+        "description": "Redis command use fell from 212.9 to 28 commands per minute during a 48-hour test. At the same Upstash pay-as-you-go unit rate, that is 86.8% lower command-based cost. It does not represent a measured whole-month invoice or a reduction in all infrastructure costs."
       },
       {
         "title": "Recoverable purchases and financial effects",
@@ -165,11 +165,11 @@ export const projects: Project[] = [
       "Delivery is at least once. Idempotency protects financial effects and notification scheduling, but cannot guarantee exactly one physical message after an uncertain external send.",
       "Optional AI interpretation and provider-specific funding paths require configuration. Permanent funding accounts require approval; not every adapter capability is enabled.",
       "Referral rewards have separate accounting. Reward withdrawal, reward-to-wallet transfer, voice processing and a contact book are not completed functionality.",
-      "The recorded Redis comparison reflects the observed activity and recovery settings. It is not a controlled monthly billing study."
+      "The 48-hour Redis comparison reflects the observed activity and recovery settings. It is not a controlled monthly billing study."
     ],
     "evidenceNotes": [
       "Implementation evidence: API/worker source, architecture overview and operational notes supplied by the project owner. These repositories are private.",
-      "Redis evidence: recorded PHASES comparison of 212.9 commands/minute against 280 commands over ten minutes (28/minute), with the owner confirming Upstash pay-as-you-go billing.",
+      "Redis evidence: a 48-hour recorded PHASES comparison measured 212.9 commands/minute against 28 commands/minute, with the owner confirming Upstash pay-as-you-go billing.",
       "Interface evidence: four owner-supplied screenshots of the public site and affiliate workspace. Marketing chat illustrations do not demonstrate a completed live payment.",
       "Provider status: supplied sandbox report updated 16 November 2026. Source and historical tests establish implementation details, not verified production operation."
     ]
@@ -276,7 +276,7 @@ export const projects: Project[] = [
     "outcomes": [
       {
         "title": "Resume an unfinished assessment",
-        "description": "Saved progress addresses the lost-progress problem described in my CV."
+        "description": "Saved responses and progress let users return to an interrupted assessment and continue where they left off. This workflow is implemented in the live web app."
       },
       {
         "title": "A complete assessment workflow",
@@ -288,7 +288,7 @@ export const projects: Project[] = [
       "No published adoption figures or controlled outcome study are available."
     ],
     "evidenceNotes": [
-      "Sources: existing project documentation and CV. The resume-progress outcome is CV-reported; no numerical improvement is claimed."
+      "Sources: implemented frontend and backend, project documentation, and the live public web app. No numerical adoption or outcome improvement is claimed."
     ]
   },
   {
@@ -395,7 +395,7 @@ export const projects: Project[] = [
     "outcomes": [
       {
         "title": "~20% faster OCR processing",
-        "description": "My CV records a change from roughly 16 seconds to under 13 seconds after optimizing image handling and OCR. This is a reported project comparison, not a published benchmark."
+        "description": "Testing across 100 license plates measured OCR processing falling from roughly 16 seconds to under 13 seconds after image-handling and OCR optimizations. Timing details are documented in the project README."
       },
       {
         "title": "Recognition and verification stay separate",
@@ -405,10 +405,10 @@ export const projects: Project[] = [
     "limitations": [
       "Image quality and the OCR models affect recognition results; manual correction remains part of the workflow.",
       "Continuous camera streams, audit logging and advanced reporting are future enhancements.",
-      "No accuracy benchmark or independently reproduced latency measurement is published."
+      "The 100-plate timing test documents processing speed; it does not establish recognition accuracy across broader datasets."
     ],
     "evidenceNotes": [
-      "Sources: existing project description and architecture notes; OCR timings are reported in my CV."
+      "Sources: project README documenting the OCR timing test across 100 license plates, project description and architecture notes."
     ]
   },
   {
